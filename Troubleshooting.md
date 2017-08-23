@@ -14,3 +14,7 @@ make[1]: Leaving directory `/home/ubuntu/xvdf/openwrt'
 make: *** [world] Error 2
 ```
 參考官方 [issue 17](https://github.com/MediaTek-Labs/linkit-smart-7688-feed/issues/17)
+
+## Issue 2
+
+關於 ```libmraa``` 編譯時期的問題，可參考官方 [issue 33](https://github.com/MediaTek-Labs/linkit-smart-7688-feed/issues/33)
