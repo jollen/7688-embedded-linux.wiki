@@ -1,4 +1,4 @@
-### Issue #1
+## Issue #1
 
 找不到 ```./wifi_binary/mt_wifi.ko_3.18.45``` 的錯誤：
 
