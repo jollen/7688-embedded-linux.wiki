@@ -19,7 +19,7 @@ $ make menuconfig
 #!/bin/sh
 
 MAX_SIZE=20000000
-MON_FILE=./memleak_output_$(uname -n)
+MON_FILE=./slabinfo_output_$(uname -n)
 while true
 do
     date >> $MON_FILE
@@ -39,7 +39,7 @@ do
 
     # kmemleak
     kmemleak=/sys/kernel/debug/kmemleak
-    [ -r $kmemleak ] && cat $kmemleak > /storage/kmemleak_$(uname -n).out
+    [ -r $kmemleak ] && cat $kmemleak > ./kmemleak_$(uname -n).out
 
     sleep 300
 done
