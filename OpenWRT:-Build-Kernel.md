@@ -1,3 +1,11 @@
+## Install Toolchain
+
 ```
-$ make target/linux/compile
+$ make tools/install V=99
+```
+
+## Build Kernel
+
+```
+$ make target/linux/compile V=99
 ```
