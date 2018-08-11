@@ -2,6 +2,7 @@
 
 ```
 $ make tools/install V=99
+$ make toolchain/install V=99
 ```
 
 ## Build Kernel
