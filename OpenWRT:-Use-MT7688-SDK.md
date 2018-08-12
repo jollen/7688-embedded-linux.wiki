@@ -29,3 +29,7 @@ $ find ./ -name "cdata.ko" -print
 ./build_dir/target-mipsel_24kec+dsp_uClibc-0.9.33.2/linux-ramips_mt7688/cdata/ipkg-ramips_24kec/kmod-cdata/lib/modules/3.18.23/cdata.ko
 ./build_dir/target-mipsel_24kec+dsp_uClibc-0.9.33.2/linux-ramips_mt7688/cdata/cdata.ko
 ```
+
+## Linkit 7688 Pinout
+
+* https://labs.mediatek.com/en/blog/mediatek-linkit-smart-7688-and-mediatek-linkit-smart-7688-duo-which-one-is-right-for-my-project
