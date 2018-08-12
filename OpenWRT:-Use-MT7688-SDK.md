@@ -1,3 +1,12 @@
+## Prerequisite
+
+* Use Ubuntu 14.04 (x86_64) or Ubuntu 16.04 (x86_64)
+* Install build packages.
+
+```
+$ sudo apt-get install subversion build-essential gcc-multilib g++-multilib
+```
+
 ## Install SDK
 
 ```
